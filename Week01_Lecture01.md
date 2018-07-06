@@ -1,2 +1,2 @@
 성빈느낀점:
-머신러닝이 응용되는 분야는 정말 많고 미래에는 점점 더 많아질 것이다. 머신러닝의 방법에는 supervised learning 과 unsupervised learning이 있다. supervised의 경우 예전에 스터디할때 해봤던 regression과 classification이 있다. unsupervised 기법은 전자와 다르게 supervision이 없기때문에 알고리즘 스스로가 판단을 하게되는데 이 과정을 아직 잘 감이 안온다. ㅅㄱ 
+머신러닝이 응용되는 분야는 정말 많고 미래에는 점점 더 많아질 것이다. 머신러닝의 방법에는 supervised learning 과 unsupervised learning이 있다. supervised의 경우 예전에 스터디할때 해봤던 regression과 classification이 있다. unsupervised 기법은 전자와 다르게 supervision이 없기때문에 알고리즘 스스로가 판단을 하게되는데 이 과정은 아직 잘 감이 안온다. 근데 잠은 온다. ㅅㄱ 
