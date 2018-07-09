@@ -1,3 +1,7 @@
+https://www.youtube.com/watch?v=3AwO0O6hWBI&t=0s&index=4&list=PLt9QR0WkC4WVszuogbmIIHIIQ2RMI78RC
+
+***
+
 진구(2018/07/09):  
 확률 들어가는 첫강이라 중요한 개념이 많이 나옴.  
 **IID**: 영어로 써놔서 어려워 보일 뿐, trial 간 독립이란 뜻  
