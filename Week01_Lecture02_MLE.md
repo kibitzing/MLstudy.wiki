@@ -37,10 +37,10 @@ binomial distribution 은 결과가 두가지만 있는것이고 베르누이의
 
 아무래도 나는 크게 2가지 부분이 새로이 remind 되었다.
 
-log function은 monotonic한 성질을 가지고 있어서 함수 또는 수식의 분석에 자주 쓰이는 것 같다. 또한 log function은 곱셈을 덧셈으로 바꿔줄 수 있으므로 수식 전개에도 별 조건없이 많이 쓰인다.
+1. log function은 monotonic한 성질을 가지고 있어서 함수 또는 수식의 분석에 자주 쓰이는 것 같다. 또한 log function은 곱셈을 덧셈으로 바꿔줄 수 있으므로 수식 전개에도 별 조건없이 많이 쓰인다.
 
-Maximum Likelihood Estimation (MLE)
+2, Maximum Likelihood Estimation (MLE)
 
-나는 argmax f(x|θ)에서 θ가 확률의 조건부에 포함되어 있는것에 주목했다. 조건부 쪽에 변수 값, 즉 파라미터 값이 존재하기 때문에 ML로 표현되고, 이는 더 나아가 inference model로 간주할 수 있다.
-Inference model <-> Generative model (딥 러닝 분아야에서 Autoencoder, GAN, etc)
+* 나는 argmax f(x|θ)에서 θ가 확률의 조건부에 포함되어 있는것에 주목했다. 조건부 쪽에 변수 값, 즉 파라미터 값이 존재하기 때문에 ML로 표현되고, 이는 더 나아가 inference model로 간주할 수 있다.
+* Inference model <-> Generative model (딥 러닝 분아야에서 Autoencoder, GAN, etc)
 다같이 자주 밥 먹어요 ㅋㅋㅋ
